@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">sigma&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 72, Total Commits  (last year) : 1215, Total PRs: 514, Total Issues: 655, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 72, Total Commits  (last year) : 1196, Total PRs: 514, Total Issues: 655, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 65.87728823472135;
+        stroke-dashoffset: 65.9553091856827;
       }
     }
   
